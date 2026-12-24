@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "femboy",
+  "version": "${version}",
+  "name": "Aldeano Femboy",
+  "description": "Orejitas, traje maid y tradeos cute.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": { "main": ["com.femboy.FemboyMod"], "client": ["com.femboy.FemboyCliente"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
